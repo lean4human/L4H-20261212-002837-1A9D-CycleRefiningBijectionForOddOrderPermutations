@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-002837-1A9D-CycleRefiningBijectionForOddOrderPermutations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Give a uniform explicit bijection $\\Phi_n\\colon O_n\\to P_n$ for every nonnegative integer $n$, and describe a natural integer-valued statistic $s_n$ on the odd-order permutations. Give the forward and inverse rules and prove that they are inverse on the indicated classes and that\n$$\ns_n(\\pi)=\\operatorname{cyc}(\\Phi_n(\\pi)) \\qquad(\\pi\\in O_n).\n$$\nDescribe the statistic directly in terms of the source permutations and explain its combinatorial meaning. Here $\\operatorname{cyc}$ counts all cycles, including fixed points.",
+          "title": "A cycle-refining bijection for odd-order and parity-admissible permutations",
+          "value": "Such a bijection would give a combinatorial refinement of the odd-order permutation count by realizing each entry of the first-kind Bessel–Stirling triangle as a count by a natural statistic on these permutations."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，用统一的显式规则构造双射 $\\Phi_n\\colon O_n\\to P_n$，并在奇数阶排列上给出一个自然的整数值统计量 $s_n$。给出正向和逆向规则，证明两者在相应排列类上互为逆，并且满足\n$$\ns_n(\\pi)=\\operatorname{cyc}(\\Phi_n(\\pi)) \\qquad(\\pi\\in O_n).\n$$\n请直接从源端排列描述该统计量，并说明它的组合意义。这里 $\\operatorname{cyc}$ 计数所有循环，包括不动点。",
+          "title": "奇数阶排列与奇偶可容许排列之间保留循环统计量的双射",
+          "value": "这样的双射将细化奇数阶排列的计数，使第一类贝塞尔–斯特林三角形的每一项都能解释为按源端自然统计量计数的结果。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vencislav Popov"
+        ],
+        "locator": "Section Nine, second subsection, printed page twenty-nine. The same question appears after Proposition Six dot Eight on printed page twenty.",
+        "path": "README.md",
+        "prior_credit": "Vencislav Popov posed the explicit bijection question. His restricted-insertion theorem identifies the cycle counts of the parity-admissible class, and the following proposition establishes the equality of the total counts.",
+        "revision": "5dd3bed157c5217d16ae8d66e20dc32b998f981a",
+        "sha256": "67e9e1a29ff71f254f912a03af5187634fd0612c5776e4f01b9990d91353f6ea"
+      },
+      "state": "preparing",
+      "target_digest": "5a6eee02182a2566c7ceccdcf41efd8f459fc63affaa00c9d10bef49dca9014c"
+    }
+  }
 }
